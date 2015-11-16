@@ -1,34 +1,38 @@
-#The Words GAME - MPS
+#The Words GAME - MPS#
 
 This is a simple word puzzle word game in Romanian, that can be played in a multiplayer environment.
-##Tehnologii software:
+##Tehnologii software:##
 - JAVA - J2EE + maven - backend
 - HTML CSS Javascript WebSockets - frotend(ClifJS)
-##Model Arhitectural
-###Backend
+
+##Model Arhitectural##
+
+###Backend###
 - Dictionary - componenta de dictionare care se ocupa cu verificatul cuvintelor in dicitonar
 - Engine - componenta care se ocupa de generat litere aleator
 - Player - componenta care se ocupa de primit input de la client, cheama DictionaryClass.isValid(cuvant) si ofera punctaj + alte validari adiacenta
 - PlayerController - WebSocketController - pentru bonus partea de multiplayer asculta pe evenimentele de emit de la client cu cuvinte si se leaga la PlayerClass dand punctaje inapoi pe canal
-- Frontend - WordGame Controller
-##Roluri
+###Frontend###
+- WordGame Controller
+- socket integration
+##Roluri##
 - Mihai Soare - Product Owner
 - Trifan Alexandru - Full Stack Developer + UX Designer + Technical Coordinator
 - Andrei Smeada - Technical Writter
 - Dragos Visan - Quality Assurance Engineer
 - Mihaita Ghiorghe - Team Leader + Backend Developer
 - Cosmin Boaca - Backend Developer
-##Version Control
+##Version Control##
 - github: https://github.com/atrifan/habarNam
 - wiki (nu e neaparat necesar putem scrie documentatia in README de pe github sau sa facem un git page)
-##Change Log:
+##Change Log:##
 * v0.1 - README and planning
 * v0.2 - Project Structure + pom.xml + discuss about dictionary(remote or static)
 * v0.3 - Functional DictionaryClass and EngineClass + eventual UT
 * v0.4 - PlayerClass
 * v0.6(Bonus) - PlayerController and frontend interface(the frontend interface should use websockets - library socket.io for real-time) + testing
 * v0.7(Bonus) - Deploy on TomCat - done
-##Tehnical Class Description:
+##Tehnical Class Description:##
 * **Dictionary**:
  public boolean isValid(String word);
 * **Engine**: 
