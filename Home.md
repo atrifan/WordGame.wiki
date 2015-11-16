@@ -76,7 +76,7 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 
 ##Class Diagram## :
 
-![Class Diagram](https://drive.google.com/open?id=0B1EEdPeyWeb5RzVGWU1nUlF3R3M)
+![Class Diagram](blob:https%3A//drive.google.com/db597cdb-288b-464b-849e-3b9e9241f8b3)
 
 Arhitecture - Flow Diagram :
 
