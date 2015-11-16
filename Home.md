@@ -29,14 +29,6 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 - github: https://github.com/atrifan/habarNam
 - wiki: https://github.com/atrifan/habarNam/wiki
 
-##Change Log:##
-* v0.1 - README and planning
-* v0.2 - Project Structure + pom.xml + discuss about dictionary(remote or static)
-* v0.3 - Functional DictionaryClass and EngineClass + eventual UT
-* v0.4 - PlayerClass
-* v0.6(Bonus) - PlayerController and frontend interface(the frontend interface should use websockets - library socket.io for real-time) + testing
-* v0.7(Bonus) - Deploy on TomCat - done
-
 ##Tehnical Class Description:##
 * **Dictionary**:
 
@@ -74,13 +66,23 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 
     `emit('players', players)`
 
-##Class Diagram## :
-
-![Class Diagram](blob:https%3A//drive.google.com/db597cdb-288b-464b-849e-3b9e9241f8b3)
-
-Arhitecture - Flow Diagram :
+##Architecture Diagrams##
+* [Class Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5RzVGWU1nUlF3R3M/view)
+* [Flow Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5OWRGVmlLNzllYTQ/view)
 
 
+
+##Planning Diagram##
+* [Gannt Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5QnZfS3paTFlJOVk/view)
+
+
+##Change Log:##
+* v0.1 - README and planning
+* v0.2 - Project Structure + pom.xml + discuss about dictionary(remote or static)
+* v0.3 - Functional DictionaryClass and EngineClass + eventual UT
+* v0.4 - PlayerClass
+* v0.6(Bonus) - PlayerController and frontend interface(the frontend interface should use websockets - library socket.io for real-time) + testing
+* v0.7(Bonus) - Deploy on TomCat - done
 
 
 
