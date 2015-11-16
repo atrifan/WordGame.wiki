@@ -41,6 +41,7 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 * **Dictionary**:
     public boolean isValid(String word);
 * **Engine**:
+
     `public void registerPlayer(String name);`
     `public Player getPlayer(String name); `
     `public ArrayList getUsedWords(); `
