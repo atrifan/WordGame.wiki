@@ -74,22 +74,11 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 
     `emit('players', players)`
 
+##Class Diagram## :
 
-
-
-
-
-
-
-
-
-
-
-
-Class Diagram :
+![Class Diagram](https://drive.google.com/open?id=0B1EEdPeyWeb5RzVGWU1nUlF3R3M)
 
 Arhitecture - Flow Diagram :
-
 
 
 
