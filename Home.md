@@ -39,23 +39,40 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 
 ##Tehnical Class Description:##
 * **Dictionary**:
-    public boolean isValid(String word);
+
+    `public boolean isValid(String word);`
+
 * **Engine**:
 
     `public void registerPlayer(String name);`
+
     `public Player getPlayer(String name); `
+
     `public ArrayList getUsedWords(); `
+
     `public String getLetters();`
+
     `public ArrayList getPlayers();`
+
     `public long getScore(word); 0 - duplicat -1 gresit >0 corect`
+
 * **Player**: 
-public long getScor(); 
-public String getName(); 
-public void play(String word);
-PlayerInterface - command line 
-static main() { -- asculta la tastatura si manipuleaza o instanta de Player() }
-PlayerController - WS(websockets) 
-on('register', name);.... on('play', word); ... Player.play().... emit('scor', scor) emit('players', players)
+
+    `public long getScor(); `
+    
+    `public String getName(); `
+    
+    `public void play(String word);`
+
+* **PlayerController - WS(websockets)**
+
+    `on('register', name);`
+
+    `on('play', word);`
+    
+    `emit('scor', scor);`
+
+    `emit('players', players)`
 
 
 
