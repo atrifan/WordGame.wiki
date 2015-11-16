@@ -86,6 +86,16 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 ##Planning Diagram##
 * [Gannt Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5QnZfS3paTFlJOVk/view)
 
+##Usage:##
+. prerequisite: necesita apache-tomcat 7.x
+. `mvn install` in folderul WordGameServer
+. se copiaza folderul WordGameClient in <folder_tomcat>/webapps/
+. se copiaza din folderul WordGameServer/target/ fisierul .war generat in <folder_tomcat>/webapps/
+. se porneste tomcat: 
+    * Windows: <folder_tomcat>/bin/catalina.bat run
+    * Linux: <folder_tomcat>/bin/catalina.sh run
+. se acceseaza http://localhost:8080/WordGameClient/public/template/wordGame.html
+. jocul a fost testat pe FF latest si Chrome latest
 
 ##Change Log:##
 * v0.1 - README and planning
