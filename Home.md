@@ -87,15 +87,15 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 * [Gannt Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5QnZfS3paTFlJOVk/view)
 
 ##Usage:##
-. prerequisite: necesita apache-tomcat 7.x
-. `mvn install` in folderul WordGameServer
-. se copiaza folderul WordGameClient in <folder_tomcat>/webapps/
-. se copiaza din folderul WordGameServer/target/ fisierul .war generat in <folder_tomcat>/webapps/
-. se porneste tomcat: 
+1. prerequisite: necesita apache-tomcat 7.x
+2. `mvn install` in folderul WordGameServer
+3. se copiaza folderul WordGameClient in <folder_tomcat>/webapps/
+4. se copiaza din folderul WordGameServer/target/ fisierul .war generat in <folder_tomcat>/webapps/
+5. se porneste tomcat: 
     * Windows: <folder_tomcat>/bin/catalina.bat run
     * Linux: <folder_tomcat>/bin/catalina.sh run
-. se acceseaza http://localhost:8080/WordGameClient/public/template/wordGame.html
-. jocul a fost testat pe FF latest si Chrome latest
+6. se acceseaza http://localhost:8080/WordGameClient/public/template/wordGame.html
+7. jocul a fost testat pe FF latest si Chrome latest
 
 ##Change Log:##
 * v0.1 - README and planning
