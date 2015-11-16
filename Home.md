@@ -27,7 +27,7 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 
 ##Version Control##
 - github: https://github.com/atrifan/habarNam
-- wiki (nu e neaparat necesar putem scrie documentatia in README de pe github sau sa facem un git page)
+- wiki: https://github.com/atrifan/habarNam/wiki
 
 ##Change Log:##
 * v0.1 - README and planning
