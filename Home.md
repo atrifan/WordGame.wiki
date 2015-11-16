@@ -40,13 +40,13 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 ##Tehnical Class Description:##
 * **Dictionary**:
     public boolean isValid(String word);
-* **Engine**: 
-    public void registerPlayer(String name);
-    public Player getPlayer(String name); 
-    public ArrayList getUsedWords(); 
-    public String getLetters();
-    public ArrayList getPlayers();
-    public long getScore(word); 0 - duplicat -1 gresit >0 corect
+* **Engine**:
+    `public void registerPlayer(String name);`
+    `public Player getPlayer(String name); `
+    `public ArrayList getUsedWords(); `
+    `public String getLetters();`
+    `public ArrayList getPlayers();`
+    `public long getScore(word); 0 - duplicat -1 gresit >0 corect`
 * **Player**: 
 public long getScor(); 
 public String getName(); 
