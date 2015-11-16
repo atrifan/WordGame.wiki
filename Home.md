@@ -19,7 +19,7 @@ This is a simple word puzzle word game in Romanian, that can be played in a mult
 
 ##Roluri##
 - Mihai Soare - Product Owner
-- Trifan Alexandru - [e-mail:trifan.alex.criss@gmail.com](mailto:trifan.alex.criss@gmail.com) [CV](ro.linkedin.com/in/trifanalexandru)Full Stack Developer + UX Designer + Technical Coordinator
+- Trifan Alexandru - [e-mail:trifan.alex.criss@gmail.com](mailto:trifan.alex.criss@gmail.com) [CV](ro.linkedin.com/in/trifanalexandru) Full Stack Developer + UX Designer + Technical Coordinator
 - Andrei Smeada [e-mail:andreismeada@gmail.com](mailto:andreismeada@gmail.com) - Technical Writter
 - Dragos Visan [e-mail:v.dragos19@gmail.com](mailto:v.dragos19@gmail.com) - Quality Assurance Engineer
 - Mihaita Ghiorghe [e-mail:mihaita.ghiorghe@gmail.com](mailto:mihaita.giorghe@gmail.com) - Team Leader + Backend Developer
