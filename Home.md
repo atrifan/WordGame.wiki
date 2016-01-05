@@ -1,11 +1,9 @@
-#VanGogu - MPS#
+#The Words GAME - MPS#
 
-A random drawer.
+This is a simple word puzzle word game in Romanian, that can be played in a multiplayer environment.
 ##Tehnologii software:##
-- Javascript
-- HTML5
-- CANVAS
-- Modernizr
+- JAVA - J2EE + maven - backend
+- HTML CSS Javascript WebSockets - frotend(ClifJS)
 
 ##Model Arhitectural##
 
@@ -14,6 +12,10 @@ A random drawer.
 - Engine - componenta care se ocupa de generat litere aleator
 - Player - componenta care se ocupa de primit input de la client, cheama DictionaryClass.isValid(cuvant) si ofera punctaj + alte validari adiacenta
 - PlayerController - WebSocketController - pentru bonus partea de multiplayer asculta pe evenimentele de emit de la client cu cuvinte si se leaga la PlayerClass dand punctaje inapoi pe canal
+
+###Frontend###
+- WordGame Controller
+- socket integration
 
 ##Roluri##
 - Mihai Soare - Product Owner
@@ -35,53 +37,71 @@ A random drawer.
     * Backend Developer
 
 ##Version Control##
-- github: https://github.com/atrifan/randomMorph
-- wiki: wiki: https://github.com/atrifan/randomMorph/wiki
+- github: https://github.com/atrifan/habarNam
+- wiki: https://github.com/atrifan/habarNam/wiki
 
 ##Tehnical Class Description:##
-* **color**:
+* **Dictionary**:
 
-    `alegerea culorilor intr-un mod randomizat dar dintr-un range de culori`
+    `public boolean isValid(String word);`
 
-* **setCircles**:
+* **Engine**:
 
-    `pe baza unor puncte alese se calculeaza centrul pe axa OX, axa OY, raza maxima si raza minima si faza`
+    `public void registerPlayer(String name);`
 
-* **draw**: 
+    `public Player getPlayer(String name); `
 
-    `functie care se ocupa de desenarea efectiva`
+    `public ArrayList getUsedWords(); `
 
-* **export**
+    `public String getLetters();`
 
-    `metoda care exporta canvasul in format imagine`
+    `public ArrayList getPlayers();`
 
-* **startGenerate**
+    `public long getScore(word); 0 - duplicat -1 gresit >0 corect`
 
-    `metoda care incepe generarea random a punctelor`
+* **Player**: 
 
-* **setLinePoints**
+    `public long getScor(); `
+    
+    `public String getName(); `
+    
+    `public void play(String word);`
 
-    `metoda care seteaza punctul de inceput si de sfarsit al unei linii drepte asupra careia se vor aplica transformarile`
+* **PlayerController - WS(websockets)**
+
+    `on('register', name);`
+
+    `on('play', word);`
+    
+    `emit('scor', scor);`
+
+    `emit('players', players)`
 
 ##Architecture Diagrams##
-* [Class Diagram]
-* [Flow Diagram]
+* [Class Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5RzVGWU1nUlF3R3M/view)
+* [Flow Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5OWRGVmlLNzllYTQ/view)
 
 
 
 ##Planning Diagram##
-* [Gannt Diagram](https://drive.google.com/file/d/0BwD86z7fDRpHcTFjMG1BVTBzY0E/view)
+* [Gannt Diagram](https://drive.google.com/file/d/0B1EEdPeyWeb5QnZfS3paTFlJOVk/view)
 
 ##Usage:##
-1. Chrome(latest)
-2. Open public/draw.html - locally
-3. Enjoy
+1. prerequisite: necesita apache-tomcat 7.x
+2. `mvn install` in folderul WordGameServer
+3. se copiaza folderul WordGameClient in <folder_tomcat>/webapps/
+4. se copiaza din folderul WordGameServer/target/ fisierul .war generat in <folder_tomcat>/webapps/
+5. se porneste tomcat: 
+    * Windows: <folder_tomcat>/bin/catalina.bat run
+    * Linux: <folder_tomcat>/bin/catalina.sh run
+6. se acceseaza http://localhost:8080/WordGameClient/public/template/wordGame.html
+7. jocul a fost testat pe FF latest si Chrome latest
 
-##Test cases:##
-1. Testare pe browsere multiple
-2. Verificare JS pentru erori sintactice
-3. Verificare ca imaginile generate sunt diferite intr-o mica parte(partea de random) dar imaginea finala sa fie la fel
-
-
-
+##Change Log:##
+* v0.1 - README and planning
+* v0.2 - Project Structure + pom.xml + discuss about dictionary(remote or static)
+* v0.3 - Functional DictionaryClass and EngineClass + eventual UT
+* v0.4 - PlayerClass
+* v0.6(Bonus) - PlayerController and frontend interface(the frontend interface should use websockets - library socket.io for real-time) + testing
+* v0.7(Bonus) - Deploy on TomCat - done
 
